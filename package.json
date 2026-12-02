@@ -1,16 +1,27 @@
 {
   "name": "fb-ubuntu-app",
   "version": "1.0.0",
-  "description": "",
+  "description": "Facebook Desktop App for Ubuntu",
   "main": "main.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "electron ."
+    "start": "electron .",
+    "dist": "electron-builder --linux deb"
   },
   "keywords": [],
-  "author": "",
+  "author": "thawan951951951 <thawan951951951@gmail.com>",
   "license": "ISC",
   "devDependencies": {
-    "electron": "^45.6.0"
+    "electron": "^45.6.0",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.nizar.facebook",
+    "productName": "Facebook",
+    "linux": {
+      "target": "deb",
+      "icon": "icon.png",
+      "category": "Network"
+    }
   }
 }
